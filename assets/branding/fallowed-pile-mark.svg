@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Fallowed Pile</title>
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <path
+      d="M8 43V8H43V12"
+      stroke="#b08a4b"
+      stroke-width="1.5"
+      opacity="0.66"
+    />
+    <path
+      d="M15 50V15H50V20"
+      stroke="#b08a4b"
+      stroke-width="2"
+      opacity="0.84"
+    />
+    <path
+      d="M22 57V22H57V57H39M31 57H22"
+      stroke="#eee2c6"
+      stroke-width="3"
+    />
+  </g>
+</svg>
